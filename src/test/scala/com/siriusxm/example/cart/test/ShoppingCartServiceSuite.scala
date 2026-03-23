@@ -1,8 +1,9 @@
 package com.siriusxm.example.cart.test
 
 import cats.effect.{Async, IO}
-import com.siriusxm.example.cart.test.Domain.Product
-import com.siriusxm.example.cart.test.Errors.{ProductNotFoundException, ProductQuantityShouldBeEqualOrGreatToZero}
+import com.siriusxm.example.cart.Domain.Product
+import com.siriusxm.example.cart.Errors.{ProductNotFoundException, ProductQuantityShouldBeEqualOrGreatToZero}
+import com.siriusxm.example.cart.{ProductService, ShoppingCartService, ShoppingCartServiceImpl}
 import munit.CatsEffectSuite
 
 class ShoppingCartServiceSuite extends CatsEffectSuite {

@@ -1,7 +1,7 @@
-package com.siriusxm.example.cart.test
+package com.siriusxm.example.cart
 
 import cats.effect.{IO, IOApp}
-import com.siriusxm.example.cart.test.Domain.Product
+import Domain.Product
 import io.circe.Decoder
 import io.circe.generic.semiauto._
 

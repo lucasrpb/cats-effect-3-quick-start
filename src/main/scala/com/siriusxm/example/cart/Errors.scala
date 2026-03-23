@@ -1,4 +1,4 @@
-package com.siriusxm.example.cart.test
+package com.siriusxm.example.cart
 
 object Errors {
 
